@@ -1,0 +1,71 @@
+### 1. THEFITAPI 라이브러리 파일 추가
+
+- 상품 상세페이지 제일 마지막에 코드를 추가해주시기 바랍니다.
+```
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/jquery-3.3.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/thefitapi_depend_converse.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_converse.min.js"></script>
+```
+
+
+### 2. 사이즈 추천 애드온 버튼 생성
+
+- TFS_B2B_LIB 객체를 생성하고 init("APIKEY")를 수행하면 class="thefitshoes-div" div 객체에 사이즈 추천 애드온 버튼이 생성됩니다.
+``` 
+<script>
+    var TFSOBJ = new TFS_B2B_LIB();
+    TFSOBJ.init("~~~~~~~~~~~~APIKEY~~~~~~~~~~~~");
+</script>
+
+<div class="thefitshoes-div">
+</div>
+``` 
+
+### 3. 예시
+```
+<!doctype html>
+<html lang="en">
+<head></head>
+
+<body>
+  <div class="thefitshoes-div">
+  </div>
+
+  <div class="thefitshoes-div">
+  </div>
+</body>
+
+<!-- thefit lib import start -->
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/jquery-3.3.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/thefitapi_depend_converse.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_converse.min.js"></script>
+<!-- thefit lib import end -->
+
+<script>
+      function docReady() {
+          var TFSOBJ = new TFS_B2B_LIB();
+          TFSOBJ.init("adcd049e-742d-43ef-b54e-a907a6832256");
+      }
+
+      // Document Ready ------------------------------------------------------ start
+      if (document.addEventListener) {
+          // Mozilla, Opera, Webkit
+          document.addEventListener("DOMContentLoaded", function() {
+              document.removeEventListener("DOMContentLoaded", arguments.callee, false);
+              docReady();
+          }, false);
+      } else if (document.attachEvent) {
+          // If IE event model is used
+          document.attachEvent("onreadystatechange", function() {
+              if (document.readyState === "complete") {
+                  document.detachEvent("onreadystatechange", arguments.callee);
+                  docReady();
+              }
+          });
+      }
+      // Document Ready ------------------------------------------------------ end
+</script>
+</html>
+```
+
+### 4(optional). 상품상세페이지 선택하기 버튼 이벤트 함수 / 비교 프로세스 이벤트 함수 등록 (GA관련)
