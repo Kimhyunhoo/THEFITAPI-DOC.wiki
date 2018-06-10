@@ -22,16 +22,13 @@
 </div>
 ``` 
 
-### 3. 예시
+### 3. 적용 예시
 ```
 <!doctype html>
 <html lang="en">
 <head></head>
 
 <body>
-  <div class="thefitshoes-div">
-  </div>
-
   <div class="thefitshoes-div">
   </div>
 </body>
