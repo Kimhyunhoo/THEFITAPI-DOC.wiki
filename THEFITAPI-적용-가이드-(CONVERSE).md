@@ -78,7 +78,3 @@ API_KEY가 맞지 않거나 신발 사이즈 정보를 찾을 수 없을 때 |
 ------------ |
 ![](https://cfdist.thefitshoes.com/b2b/b2b_images/b2b_docs/addon_button_not_found.png)|
 
-
-
-
-### 4(optional). 상품상세페이지 선택하기 버튼 이벤트 함수 / 비교 프로세스 이벤트 함수 등록 (GA관련)
