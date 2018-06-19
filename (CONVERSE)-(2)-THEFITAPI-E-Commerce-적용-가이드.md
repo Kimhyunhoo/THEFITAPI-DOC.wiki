@@ -17,18 +17,18 @@
 #### (1) 구매완료 페이지 
 - 페이지 URL(예시) : https://www.converse.co.kr/confirmation/201801191120423123070268
 - 페이지 스크린샷
-- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_order_complete_page.png' width="70%">
+- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_order_complete_page.png' width="90%">
 
 <br>
 
 #### (2) 주문취소 페이지 
 - 페이지 URL(예시) : https://www.converse.co.kr/account/orders
 - 페이지 스크린샷
-- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_cancel_page.png' width="70%">
+- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_cancel_page.png' width="90%">
 
 <br>
 
 #### (3) 반품 페이지
 - 페이지 URL(예시) : https://www.converse.co.kr/account/orders/returnable
 - 페이지 스크린샷
-- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_refund_page.png' width="70%">
+- <img src='https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/converse_refund_page.png' width="90%">
