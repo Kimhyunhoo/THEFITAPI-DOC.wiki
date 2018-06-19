@@ -4,7 +4,6 @@
 - 라이브러리 파일만 추가하면 자동으로 처리됩니다. (객체생성 등 작업 없음)
 
 ```
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-31455758-4"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/jquery-3.3.1.min.js"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_converse_ecommerce.min.js"></script>
 ```
