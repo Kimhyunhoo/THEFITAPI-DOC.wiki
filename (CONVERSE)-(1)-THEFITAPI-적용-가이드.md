@@ -7,16 +7,14 @@
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/thefitapi_depend_converse.min.js"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_converse.min.js"></script>
 ```
-
-
+<br>
 
 ### 2. 사이즈 추천 애드온 버튼 생성
 
 - TFS_B2B_LIB 객체를 생성하고 init("APIKEY")를 수행하면<br> 
   `<div class="thefitshoes-div"></div>`<br>
   요소(element)에 사이즈 추천 애드온 버튼이 생성됩니다.
-- APIKEY는 THEFIT 관리자가 전달해드립니다.<br>
-  KEY를 전달받지 못했거나 분실한 경우에는<br> 
+- APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
 
 ``` 
@@ -28,6 +26,7 @@
 <div class="thefitshoes-div">
 </div>
 ``` 
+<br>
 
 ### 3. 적용 예시
 ```
@@ -72,7 +71,10 @@
 </script>
 </html>
 ```
+- docReady 관련 부분은 예시로 작성한 것으로 반드시 필요한 사항은 아닙니다.
+<br>
 
+### 4. 적용 결과
 사용자 신발 정보 미입력 상태 |
 ------------ |
 ![](https://cfdist.thefitshoes.com/b2b/b2b_images/b2b_docs/addon_button_ok_before.png)|
