@@ -12,7 +12,9 @@
 
 ### 2. 사이즈 추천 애드온 버튼 생성
 
-- TFS_B2B_LIB 객체를 생성하고 init("APIKEY")를 수행하면 `<div class="thefitshoes-div"></div>` 요소(element)에 사이즈 추천 애드온 버튼이 생성됩니다.
+- TFS_B2B_LIB 객체를 생성하고 init("APIKEY")를 수행하면 
+  `<div class="thefitshoes-div"></div>` 
+  요소(element)에 사이즈 추천 애드온 버튼이 생성됩니다.
 - APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는 kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주시면 됩니다.
 
 ``` 
