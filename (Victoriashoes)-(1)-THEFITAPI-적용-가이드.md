@@ -18,13 +18,13 @@
   kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
 
 ``` 
+<div class="thefitshoes-div">
+</div>
+
 <script>
     var TFSOBJ = new TFS_B2B_LIB();
     TFSOBJ.init("~~~~~~~~~~~~APIKEY~~~~~~~~~~~~");
 </script>
-
-<div class="thefitshoes-div">
-</div>
 ``` 
 <br>
 
