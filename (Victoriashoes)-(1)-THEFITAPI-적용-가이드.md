@@ -17,6 +17,7 @@
   해당 `<div>`에 사이즈 추천 애드온 버튼이 생성됩니다.
 - APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
+- CORS는 `victoriashoes.co.kr` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.
 
 ``` 
 <div class="thefitshoes-div">
