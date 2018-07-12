@@ -13,4 +13,7 @@ Welcome to the THEFITAPI wiki!
 
 ### FILA
 - [(FILA) (1) THEFITAPI 적용 가이드](https://github.com/motobyus/THEFITAPI/wiki/(FILA)-(1)-THEFITAPI-%EC%A0%81%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+<br>
 
+### New Balance
+- 준비 중
