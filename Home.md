@@ -23,7 +23,8 @@ Welcome to the THEFITAPI wiki!
 <br>
 
 ### New Balance
-- 준비 중
+- [(New Balance) (1) THEFITAPI 적용 가이드](https://github.com/motobyus/THEFITAPI-DOC/wiki/(New-Balance)-(1)-THEFITAPI-%EC%A0%81%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
 ***
 
 <br>
