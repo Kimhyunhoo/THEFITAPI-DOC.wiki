@@ -3,9 +3,9 @@
 - 상품 상세페이지 제일 마지막에 코드를 추가해주시기 바랍니다.
 - 사용하고 있는 jQuery 라이브러리 보다 먼저 불러오는 경우 문제가 발생할 수 있습니다.
 ```
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/thefitapi_depend_converse.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_converse.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/jquery-3.3.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/thefitapi_depend_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/vans/thefitapi_lib_vans.min.js"></script>
 ```
 <br>
 
@@ -17,7 +17,7 @@
   해당 `<div>`에 사이즈 추천 애드온 버튼이 생성됩니다.
 - APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
-- CORS는 `converse.co.kr, converse.brzc.kr` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.
+- CORS는 `shop.vans.co.kr, www.shop.vans.co.kr` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.
 
 ``` 
 <div class="thefitshoes-div">
@@ -74,6 +74,9 @@
 </html>
 ```
 - docReady 관련 부분은 예시로 작성한 것으로 반드시 필요한 사항은 아닙니다.
+- 삭제하셔도 됩니다. 다만 아래 내용을 호출하셔야 버튼이 생성되고 보여집니다.
+   var TFSOBJ = new TFS_B2B_LIB();
+   TFSOBJ.init("~~~~~~~~~~~~APIKEY~~~~~~~~~~~~");
 <br>
 
 ### 4. 적용 결과
