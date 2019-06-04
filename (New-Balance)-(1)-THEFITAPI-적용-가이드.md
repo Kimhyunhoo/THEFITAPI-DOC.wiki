@@ -4,8 +4,8 @@
 - 사용하고 있는 jQuery 라이브러리 보다 먼저 불러오는 경우 문제가 발생할 수 있습니다.
 ```
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/thefitapi_depend_newbal.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/newbal/thefitapi_lib_newbal.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/thefitapi_depend_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/newbal/thefitapi_lib_vans.min.js"></script>
 ```
 <br>
 
@@ -17,7 +17,10 @@
   해당 `<div>`에 사이즈 추천 애드온 버튼이 생성됩니다.
 - APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
-- CORS는 `nbkorea.com, prd.www.nbkorea.com, prd.m.nbkorea.com` 도메인에 대해서 허용되어 있습니다. 변경이나 추가는 언제든지 이메일로 알려주세요.
+- CORS는 `https://qa.vans.co.kr/, https://uat-vans.brzc.kr/` 도메인에 대해서 허용되어 있습니다. 변경이나 추가는 언제든지 이메일로 알려주세요.
+
+
+
 
 ``` 
 <div class="thefitshoes-div">
@@ -43,8 +46,8 @@
 
 <!-- thefit lib import start -->
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/thefitapi_depend_newbal.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/newbal/thefitapi_lib_newbal.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/newbal/thefitapi_depend_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/newbal/thefitapi_lib_vans.min.js"></script>
 <!-- thefit lib import end -->
 
 <script>
