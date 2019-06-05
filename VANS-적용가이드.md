@@ -42,15 +42,15 @@
 </body>
 
 <!-- thefit lib import start -->
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/converse/thefitapi_depend_vans.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/converse/thefitapi_lib_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/jquery-3.3.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/thefitapi_depend_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/vans/thefitapi_lib_vans.min.js"></script>
 <!-- thefit lib import end -->
 
 <script>
       function docReady() {
           var TFSOBJ = new TFS_B2B_LIB();
-          TFSOBJ.init("adcd049e-742d-43ef-b54e-a907a6832256");
+          TFSOBJ.init("~~~~~~~~~~~");
       }
 
       // Document Ready ------------------------------------------------------ start
