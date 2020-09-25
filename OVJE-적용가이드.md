@@ -44,9 +44,9 @@
   </div>
 </body>
 
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/thefitapi_depend_vans.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/vans/thefitapi_lib_vans.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/ovje/jquery-3.3.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/ovje/thefitapi_depend_ovje.min.js"></script>
+<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/ovje/thefitapi_lib_ovje.min.js"></script>
 
 <script>
     var TFSOBJ = new TFS_B2B_LIB();
