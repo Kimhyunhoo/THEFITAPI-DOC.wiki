@@ -58,5 +58,5 @@
 <br>
 
 ### 4. 적용 결과
-
+![](https://cfdist.thefitapi.com/shoes_b2b_images/b2b_docs/thefit_v6_button_example.png)|
 API_KEY가 맞지 않거나 신발 사이즈 정보를 찾을 수 없을 때는 버튼이 사라집니다.
