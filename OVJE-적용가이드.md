@@ -27,7 +27,7 @@
 
 <script>
     var TFSOBJ = new TFS_B2B_LIB();
-    TFSOBJ.init("~~~~~~~~~~~~APIKEY~~~~~~~~~~~~");
+    TFSOBJ.init("이메일로 전달해드리는 APIKEY");
 </script>
 ``` 
 <br>
@@ -43,35 +43,13 @@
   </div>
 </body>
 
-<!-- thefit lib import start -->
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/jquery-3.3.1.min.js"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/vans/thefitapi_depend_vans.min.js"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_publish/vans/thefitapi_lib_vans.min.js"></script>
-<!-- thefit lib import end -->
 
 <script>
-      function docReady() {
-          var TFSOBJ = new TFS_B2B_LIB();
-          TFSOBJ.init("~~~~~~~~~~~");
-      }
-
-      // Document Ready ------------------------------------------------------ start
-      if (document.addEventListener) {
-          // Mozilla, Opera, Webkit
-          document.addEventListener("DOMContentLoaded", function() {
-              document.removeEventListener("DOMContentLoaded", arguments.callee, false);
-              docReady();
-          }, false);
-      } else if (document.attachEvent) {
-          // If IE event model is used
-          document.attachEvent("onreadystatechange", function() {
-              if (document.readyState === "complete") {
-                  document.detachEvent("onreadystatechange", arguments.callee);
-                  docReady();
-              }
-          });
-      }
-      // Document Ready ------------------------------------------------------ end
+    var TFSOBJ = new TFS_B2B_LIB();
+    TFSOBJ.init("이메일로 전달해드리는 APIKEY");
 </script>
 </html>
 ```
