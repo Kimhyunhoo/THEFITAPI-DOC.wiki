@@ -13,13 +13,8 @@
 
 ### 2. 사이즈 추천 애드온 버튼 생성
 
-- 사이즈 추천 애드온 버튼이 생성될 수 있도록 `<div>` 요소(element)를 추가합니다.<br>
-  ex) `<div class="thefitshoes-div"></div>`<br>
-- TFS_B2B_LIB 객체를 생성하고 init("APIKEY")를 수행하면<br> 
-  해당 `<div>`에 사이즈 추천 애드온 버튼이 생성됩니다.
-- APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
-  kimhyunho@thefitshoes.com / moto@thefitshoes.com 으로 연락주세요.
-- CORS는 `https://~~.vans.co.kr/, https://~~~~~vans.brzc.kr/` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.
+- 사이즈 추천 애드온 버튼이 생성될 수 있도록 `<div class="thefitshoes-div"></div>` 를 추가합니다.<br>
+- 자바스크립트 코드로 객체 생성 및 초기화 수행하면 `<div class="thefitshoes-div"></div>` 에 사이즈추천 버튼이 생성됩니다.  
 
 ``` 
 <div class="thefitshoes-div">
@@ -31,6 +26,11 @@
 </script>
 ``` 
 <br>
+
+- APIKEY는 THEFIT 관리자가 전달해드립니다. KEY를 전달받지 못했거나 분실한 경우에는<br> 
+  kimhyunho@thefitshoes.com 으로 연락주세요.
+- CORS는 `https://ovje.kr/` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.
+
 
 ### 3. 적용 예시
 ```
@@ -53,13 +53,8 @@
 </script>
 </html>
 ```
-- docReady 관련 부분은 예시로 작성한 것으로 반드시 필요한 사항은 아닙니다.
-- 삭제하셔도 됩니다. 다만 아래 내용을 호출하셔야 버튼이 생성되고 보여집니다.
-```
-   var TFSOBJ = new TFS_B2B_LIB();
-   TFSOBJ.init("~~~~~~~~~~~~APIKEY~~~~~~~~~~~~");
-```
 <br>
+
 
 ### 4. 적용 결과
 사용자 신발 정보 미입력 상태 |
