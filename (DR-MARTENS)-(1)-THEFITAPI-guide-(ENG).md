@@ -9,7 +9,7 @@
 <br>
 
 ### 2. Create 'size recommendation' add-on button
-- Add a <div> element to create a size recommendation add-on button.<br> 
+- Add a `<div>` element to create a size recommendation add-on button.<br> 
   ex) `<div class="thefitshoes-div"></div>`<br>
 
 - Create a TFS_B2B_LIB object and run init("APIKEY"), and the size recommendation add-on button is created in the corresponding <div>. 
