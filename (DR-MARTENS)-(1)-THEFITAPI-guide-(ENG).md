@@ -48,7 +48,7 @@
 <script>
   //Add the code at the end of the product detail page.
   var TFSOBJ = new TFS_B2B_LIB();
-  TFSOBJ.init("Enter the APIKEY you received.");
+  TFSOBJ.init("enter the APIKEY you received.");
 </script>
 </html>
 ```
