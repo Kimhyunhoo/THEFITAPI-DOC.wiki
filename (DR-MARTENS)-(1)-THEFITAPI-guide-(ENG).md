@@ -1,6 +1,6 @@
 ### 1. Add 'THEFITAPI' library
 - Add the code below at the end of product detail page.
-- (important) Add the code **AFTER** jQuery library.
+- (important) Add the code **BELOW** jQuery library.
 ```
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/jquery-3.3.1.min.js"></script>
 <script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/thefitapi_depend_dr_martens.min.js"></script>
