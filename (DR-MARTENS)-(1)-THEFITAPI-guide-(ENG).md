@@ -16,8 +16,6 @@
 - APIKEY will be given by THEFIT manager. If KEY is lost or not properly delivered, contact below.<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com
 - CORS is allowed for the www.drmartens.co.kr domain server only. In order to add a running server or a test server, please contact below.
-kimhyunho~
-- CORS는 `www.drmartens.co.kr` 도메인에 대해서 허용되어 있습니다. 테스트 서버가 있다면 도메인 주소를 알려주시면 추가해드리겠습니다.<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com
 ``` 
 <div class="thefitshoes-div">
