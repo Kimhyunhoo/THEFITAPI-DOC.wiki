@@ -12,7 +12,7 @@
 - Add a `<div>` element to create a size recommendation add-on button.<br> 
   ex) `<div class="thefitshoes-div"></div>`<br>
 
-- Create a TFS_B2B_LIB object and run init("APIKEY"), and the size recommendation add-on button is created in the corresponding `<div>`. 
+- Create a TFS_B2B_LIB object and run init("APIKEY"), and the size recommendation add-on button will be created in the corresponding `<div>`. 
 - APIKEY will be given by THEFIT manager. If KEY is lost or not properly delivered, contact below.<br> 
   kimhyunho@thefitshoes.com / moto@thefitshoes.com
 - CORS is allowed for the www.drmartens.co.kr domain server only. In order to add a running server or a test server, please contact below.<br>
