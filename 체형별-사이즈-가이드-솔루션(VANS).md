@@ -5,7 +5,7 @@
 
 ```
 <!-- <head></head> 태그 내 제일 마지막에 코드를 추가해주시기 바랍니다. -->
-<link href="https://d35st73gclhdrm.cloudfront.net/static_files/css/thefitClothing-modal.css" rel="stylesheet">`
+<link href="https://d35st73gclhdrm.cloudfront.net/partner_src/thefitClothing-modal.css" rel="stylesheet">`
 
 <!-- <body></body> 태그 내 제일 마지막에 코드를 추가해주시기 바랍니다. -->
 <script defer src="https://d35st73gclhdrm.cloudfront.net/partner_src/sly_slick.js"></script>
@@ -33,7 +33,7 @@ ${상품코드}에 각 상품 상세페이지에서 사용하는 브랜드의 �
 </body>
 
 <!-- thefit lib import start -->
-<link href="https://d35st73gclhdrm.cloudfront.net/static_files/css/thefitClothing-modal.css" rel="stylesheet">
+<link href="https://d35st73gclhdrm.cloudfront.net/partner_src/thefitClothing-modal.css" rel="stylesheet">
 
 <script defer type="text/javascript" src="https://d35st73gclhdrm.cloudfront.net/static_files/js/jquery.min.js"></script>
 <script defer src="https://d35st73gclhdrm.cloudfront.net/partner_src/sly_slick.js"></script>
