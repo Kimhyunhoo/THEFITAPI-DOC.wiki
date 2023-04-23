@@ -42,9 +42,9 @@
 </body>
 
 <!-- thefit lib import start -->
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/thefitapi_depend_dr_martens.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/dr_martens/thefitapi_lib_dr_martens.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/jquery3.4.1.min.js" type="text/javascript"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/thefitsize_depend_drmartens.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/thefitsize_lib_drmartens.min.js"></script>
 <!-- thefit lib import end -->
 
 <script>
