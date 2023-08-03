@@ -16,7 +16,7 @@
 - APIKEY will be given by THEFIT manager. If KEY is lost or not properly delivered, contact below.<br> 
   hyunho.kim@thefitshoes.com / seunghan.lee@thefitshoes.com
 - CORS is allowed for the "https://www.charleskeith.com" domain server only. In order to add a running server or a test server, please contact below.<br>
-  kimhyunho@thefitshoes.com / moto@thefitshoes.com
+  hyunho.kim@thefitshoes.com / moto@thefitshoes.com
 ``` 
 <div class="thefitshoes-div">
 </div>
