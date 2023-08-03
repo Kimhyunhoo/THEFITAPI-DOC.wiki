@@ -2,9 +2,9 @@
 - Add the code below at the end of product detail page.
 - (important) Add the code **BELOW** jQuery library.
 ```
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/thefitapi_depend_dr_martens.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/dr_martens/thefitapi_lib_dr_martens.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/jquery3.4.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/thefitsize_depend_charleskeith.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/thefitsize_lib_charleskeith.min.js"></script>
 ```
 <br>
 
@@ -40,9 +40,9 @@
 </body>
 
 <!-- thefit lib import start -->
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/jquery-3.3.1.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_depend/dr_martens/thefitapi_depend_dr_martens.min.js"></script>
-<script src="https://cfdist.thefitapi.com/shoes_b2b_publish/dr_martens/thefitapi_lib_dr_martens.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/jquery3.4.1.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/thefitsize_depend_charleskeith.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/charleskeith/thefitsize_lib_charleskeith.min.js"></script>
 <!-- thefit lib import end -->
 
 <script>
