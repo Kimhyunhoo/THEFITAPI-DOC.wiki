@@ -25,7 +25,7 @@
 
 <script>
     var TFSOBJ = new TFS_B2B_LIB();
-    TFSOBJ.init('8aec04c0-960e-4c8d-b0a5-d5e90a840129');
+    TFSOBJ.init('api key');
 </script>
 ``` 
 <br>
