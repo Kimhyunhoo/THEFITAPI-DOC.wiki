@@ -25,7 +25,7 @@
 
 <script>
     var TFSOBJ = new TFS_B2B_LIB();
-    TFSOBJ.init('api key');
+    TFSOBJ.init('전달받은 API KEY를 입력해주세요.');
 </script>
 ``` 
 <br>
@@ -44,7 +44,7 @@
 <!-- thefit lib import start -->
 <script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/jquery3.4.1.min.js" type="text/javascript"></script>
 <script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/thefitsize_depend_drmartens.min.js"></script>
-<script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/thefitsize_lib_drmartens.min.js"></script>
+<script src="https://cfdist.thefitapi.com/size_b2b_publish/drmartens/thefitsize_lib_drmartens_v2.min.js"></script>
 <!-- thefit lib import end -->
 
 <script>
